@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "question": "What is Generative AI?",
+        "expected_answer": "Generative AI is a type of artificial intelligence that creates new content."
+    },
+    {
+        "id": 2,
+        "question": "Which organization developed GraphRAG?",
+        "expected_answer": "Microsoft Research"
+    },
+    {
+        "id": 3,
+        "question": "Which database is used in GraphRAG?",
+        "expected_answer": "Neo4j"
+    },
+    {
+        "id": 4,
+        "question": "How are entities connected inside GraphRAG?",
+        "expected_answer": "Using relationships in a knowledge graph."
+    },
+    {
+        "id": 5,
+        "question": "Why does GraphRAG outperform vector-only retrieval on multi-hop questions?",
+        "expected_answer": "Because it traverses relationships in a knowledge graph in addition to vector similarity."
+    }
+]

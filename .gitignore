@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# ChromaDB
+chroma_db/
+
+# Neo4j local files
+neo4j/
+
+# Logs
+*.log
+
+# Temporary
+temp/
+tmp/
+
+# Jupyter
+.ipynb_checkpoints/
+# Local vector database
+chroma_db/
+
+# Cache
+cache/
+
+# Python cache
+__pycache__/
+
+# Jupyter
+notebooks/
+
+# Test cache
+.pytest_cache/

@@ -1,0 +1,88 @@
+
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2715.24it/s]
+
+
+============================================================
+RUNNING EVALUATION
+============================================================
+
+Question : What is Generative AI?
+✓ Baseline Cache Hit
+✓ Graph Cache Hit
+
+Question : Which organization developed GraphRAG?
+✓ Baseline Cache Hit
+✓ Graph Cache Hit
+
+Question : Which database is used in GraphRAG?
+✓ Baseline Cache Hit
+✓ Graph Cache Hit
+
+Question : How are entities connected inside GraphRAG?
+✓ Baseline Cache Hit
+✓ Graph Cache Hit
+
+Question : Why does GraphRAG outperform vector-only retrieval on multi-hop questions?
+✓ Baseline Cache Hit
+✓ Graph Cache Hit
+
+
+============================================================
+EVALUATION RESULTS
+============================================================
+
+Question : What is Generative AI?
+
+Baseline RAG
+Generative AI is a type of artificial intelligence that describes algorithms (such as ChatGPT) capable of creating new content—including audio, code, images, text, simulations, and videos. Its outputs can be indistinguishable from human‑generated material, depending on the model’s quality and the specific use case.
+
+GraphRAG
+{'answer': "Generative AI refers to algorithms, such as ChatGPT, that can create new content, including audio, code, images, text, simulations, and videos. It leverages machine learning techniques to produce outputs that can be indistinguishable from human-generated content, depending on the model's quality and its alignment with the input or use case. Recent advancements in this field have the potential to significantly transform content creation processes.\n", 'contexts': ['learning. But these techniques were limited to laboratories until the late 2 What is generative AI?', 'January 2023 McKinsey Explainers What is generative AI? Generative artificial intelligence (AI) describes algorithms (such as ChatGPT) that can be used to create new content, including audio, code, images, text, simulations, and videos. Recent new breakthroughs in the field have the potential to drastically change the way we approach content creation.', 'a generative AI model produce? As you may have noticed above, outputs from generative AI models can be indistinguishable from human-generated content, or they can seem a little uncanny. The results depend on the quality of the model—as we’ve seen, ChatGPT’s outputs so far appear superior to those of its predecessors— and the match between the model and the use case, or input. 3 What is generative AI?']}
+------------------------------------------------------------
+
+Question : Which organization developed GraphRAG?
+
+Baseline RAG
+I don't have enough information to answer this question.
+
+GraphRAG
+{'answer': 'User Safety: safe', 'contexts': ['Twitter, LinkedIn, Foursquare and Salesforce can be managed with Seesmic. The dashboard looks similar to that of HootSuite but integrates filtering of the stream by mentions, trends, lists etc. Figure 7.4: Seesmic There are many other tools for managing the social media engagement like Tweetdeck, MarketmeSuite, Simplify 360 and more. The choice depends on what exactly you are trying to achieve. 7.2 Social Media Monitoring and Analysis Tools Also known as the social media listening tools, these', 'was no central server or dedicated administrator but a distributed network of various local servers that communicate with each other. Users post and read messages on the local servers. Usenet resembled the BBS in many respects and is the precursor to the various Internet forums being used today. Bulletin Board Systems were in many ways a precursor to the modern form of the World Wide Web, Social Network Services and other aspects of the Internet. And as the use of the Internet became more', 'Download free eBooks at bookboon.com Understanding Social Media 53 Social Media Tools Figure 7.2: CoTweet Sprout Social: Integrates with Facebook Twitter, LinkedIn, Foursquare and Gowalla. Sprout Social is a complete social media management tool, which allows you to publish or schedule updates across various channels, monitor the conversations, collaborate with team members and analyse your performance on the social media. It also has a contact management feature and a discovery feature, which']}
+------------------------------------------------------------
+
+Question : Which database is used in GraphRAG?
+
+Baseline RAG
+I don't have enough information to answer this question.
+
+GraphRAG
+{'answer': "I don't have enough information to answer this question.", 'contexts': ['Download free eBooks at bookboon.com Understanding Social Media 55 Social Media Tools Seesmic: is again a social media management tool that comes in desktop and web based version. Like all other engagement tools it allows posting and scheduling updates, monitoring the streams across subscribed channels and in addition also has a feature of adding pictures and geo-location to the updates. Facebook, Twitter, LinkedIn, Foursquare and Salesforce can be managed with Seesmic. The dashboard looks', 'Twitter, LinkedIn, Foursquare and Salesforce can be managed with Seesmic. The dashboard looks similar to that of HootSuite but integrates filtering of the stream by mentions, trends, lists etc. Figure 7.4: Seesmic There are many other tools for managing the social media engagement like Tweetdeck, MarketmeSuite, Simplify 360 and more. The choice depends on what exactly you are trying to achieve. 7.2 Social Media Monitoring and Analysis Tools Also known as the social media listening tools, these', 'Understanding Social Media 61 Social Media Tools There are many other paid tools for social media monitoring like Lithium, Sysomos, Meltwater, Buzzmetrics, Trackur etc which can achieve most of your social media listening and measuring needs. 7.4 Other Tools There are some function specific tools available online which can be used by individuals and businesses to further their social media activity. Klout is a social media analytics provider, which measures or rates a user’s influence across']}
+------------------------------------------------------------
+
+Question : How are entities connected inside GraphRAG?
+
+Baseline RAG
+
+I don't have enough information to answer this question.
+
+
+GraphRAG
+{'answer': 'User Safety: safe', 'contexts': ['Download free eBooks at bookboon.com Understanding Social Media 32 Understanding Social Media Using this honeycomb framework they have tried to explain the implications that each block can have for how firms should engage with the social media. The figure shows how different social media activities are defined by the extent to which they focus on some or all of these blocks. For example - LinkedIn focuses primarily on Identity, reputation and Relationships, whereas Youtube focuses primarily on', 'be able to surf other user profiles. The site was based on the theory that no person is separated from another by more than six degrees. It was in 2002 that the social networking scene really hit the Internet with the launch of a site called Friendster. This site also used the similar concept of degree of separation like the now defunct SixDegrees.com and refined it to a “Circle of Friends” (that displayed the pathways connecting two people). The concept promoted the idea of a rich online', 'services provide a single dashboard with all your profiles integrated so that you can monitor all the conversations and respond to them from a single place, rather than individually monitoring all the profiles. HootSuite: Hootsuite can be used to manage multiple accounts/profiles across Facebook, LinkedIn, Twitter, MySpace, Wordpress, Ping.fm and Foursquare. The service provides an integrated dashboard for monitoring updates, creating and scheduling own updates, track click-throughs and also']}
+------------------------------------------------------------
+
+Question : Why does GraphRAG outperform vector-only retrieval on multi-hop questions?
+
+Baseline RAG
+I don't have enough information to answer this question.
+
+GraphRAG
+{'answer': 'User Safety: safe', 'contexts': ['(Zynga, Playfish, Playdom, SGN), as well as mobile gaming (ngmoco, OpenFeint) and virtual worlds for tweens (Habbo, Club Penguin, Poptropica). The aim of the chart was not to have an exhaustive list, but to give the readers a sharp overview of what type of services the social media are made up of. And according to him the three players who managed to grab the full attention within this overview were undoubtedly: Facebook, Twitter and Google.', 'on the keyword the speed of the stream can be put to fast or slow and even halted if one needs to get up for a break. So if Facebook and Twitter are all you are bothered about, Kurrently may just be the right choice. The Figure 7.7 below shows a screenshot of the Kurrently search result stream for the keyword “economy”. Figure 7.7: Screenshot of Kurrently Search Result Stream for the Keyword “economy” There are many other free tools like howsociable, Backtype, trendrr, icerocket etc that more', 'and also could be optimised, by virtue of the content posted, for it to be found on search engines. Another advantage of the blogs was that it was a comprehensive service, which offered a variety of tools and gadgets that made it versatile and user friendly. Thus blogs have evolved into a powerful social media tool that just cannot be ignored today. 2.10 Real-Time & Location-Based Social Networking (2008 onwards) As the communications and Internet technology advanced, the web trend started']}
+------------------------------------------------------------
+
+
+============================================================
+EVALUATION METRICS
+============================================================
+Total Questions       : 5
+Baseline Answers      : 5
+GraphRAG Answers      : 5
+Completion Rate       : 100.0%

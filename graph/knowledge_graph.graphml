@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Generative AI">
+      <data key="d0">Generative AI</data>
+      <data key="d1">AIModel</data>
+    </node>
+    <node id="ChatGPT">
+      <data key="d0">ChatGPT</data>
+      <data key="d1">AIModel</data>
+    </node>
+    <node id="machine learning">
+      <data key="d0">machine learning</data>
+      <data key="d1">Concept</data>
+    </node>
+    <node id="DALL-E">
+      <data key="d0">DALL-E</data>
+      <data key="d1">AIModel</data>
+    </node>
+    <node id="GPT">
+      <data key="d0">GPT</data>
+      <data key="d1">AIModel</data>
+    </node>
+    <node id="AI">
+      <data key="d0">AI</data>
+      <data key="d1">Concept</data>
+    </node>
+    <node id="pretrained transformer">
+      <data key="d0">pretrained transformer</data>
+      <data key="d1">AIModel</data>
+    </node>
+    <node id="OpenAI">
+      <data key="d0">OpenAI</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="Chatbot">
+      <data key="d0">Chatbot</data>
+      <data key="d1">Technology</data>
+    </node>
+    <node id="McKinsey">
+      <data key="d0">McKinsey</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="2022 McKinsey survey">
+      <data key="d0">2022 McKinsey survey</data>
+      <data key="d1">ResearchPaper</data>
+    </node>
+    <node id="Artificial intelligence">
+      <data key="d0">Artificial intelligence</data>
+      <data key="d1">Concept</data>
+    </node>
+    <node id="Machine learning">
+      <data key="d0">Machine learning</data>
+      <data key="d1">Concept</data>
+    </node>
+    <node id="Generative AI models">
+      <data key="d0">Generative AI models</data>
+      <data key="d1">AIModel</data>
+    </node>
+    <node id="artificial intelligence">
+      <data key="d0">artificial intelligence</data>
+      <data key="d1">Concept</data>
+    </node>
+    <node id="Siri">
+      <data key="d0">Siri</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="Alexa">
+      <data key="d0">Alexa</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="voice assistants">
+      <data key="d0">voice assistants</data>
+      <data key="d1">Technology</data>
+    </node>
+    <node id="chatbots">
+      <data key="d0">chatbots</data>
+      <data key="d1">Technology</data>
+    </node>
+    <node id="classical statistical techniques">
+      <data key="d0">classical statistical techniques</data>
+      <data key="d1">Method</data>
+    </node>
+    <node id="Alan Turing">
+      <data key="d0">Alan Turing</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="computing">
+      <data key="d0">computing</data>
+      <data key="d1">Concept</data>
+    </node>
+    <node id="generative">
+      <data key="d0">generative</data>
+      <data key="d1">Concept</data>
+    </node>
+    <edge source="Generative AI" target="machine learning">
+      <data key="d2">FALLS_UNDER</data>
+    </edge>
+    <edge source="ChatGPT" target="Generative AI">
+      <data key="d2">IS_A</data>
+    </edge>
+    <edge source="machine learning" target="artificial intelligence">
+      <data key="d2">IS_TYPE_OF</data>
+    </edge>
+    <edge source="machine learning" target="classical statistical techniques">
+      <data key="d2">FOUNDED_ON</data>
+    </edge>
+    <edge source="OpenAI" target="pretrained transformer">
+      <data key="d2">DEVELOPED</data>
+    </edge>
+    <edge source="McKinsey" target="2022 McKinsey survey">
+      <data key="d2">PROVIDES</data>
+    </edge>
+    <edge source="2022 McKinsey survey" target="AI">
+      <data key="d2">SUPPORTS</data>
+    </edge>
+    <edge source="Machine learning" target="Artificial intelligence">
+      <data key="d2">BELONGS_TO</data>
+    </edge>
+    <edge source="Machine learning" target="artificial intelligence">
+      <data key="d2">DEVELOPED</data>
+    </edge>
+    <edge source="Generative AI models" target="Machine learning">
+      <data key="d2">BELONGS_TO</data>
+    </edge>
+    <edge source="Siri" target="voice assistants">
+      <data key="d2">IS_TYPE_OF</data>
+    </edge>
+    <edge source="Alexa" target="voice assistants">
+      <data key="d2">IS_TYPE_OF</data>
+    </edge>
+    <edge source="voice assistants" target="artificial intelligence">
+      <data key="d2">FOUNDED_ON</data>
+    </edge>
+    <edge source="chatbots" target="artificial intelligence">
+      <data key="d2">FOUNDED_ON</data>
+    </edge>
+    <edge source="Alan Turing" target="computing">
+      <data key="d2">PIONEER_OF</data>
+    </edge>
+    <edge source="Alan Turing" target="machine learning">
+      <data key="d2">WORKED_ON</data>
+    </edge>
+  </graph>
+</graphml>
