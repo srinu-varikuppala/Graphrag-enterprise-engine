@@ -270,7 +270,7 @@ Follow the steps below to set up the Enterprise GraphRAG Engine on your local ma
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/graphrag-engine.git
+git clone https://github.com/srinu-varikuppala/graphrag-engine.git
 
 cd graphrag-engine
 ```
